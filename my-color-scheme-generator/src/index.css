@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  font-family: 'Inter', sans-serif;
+  --border-color: #E5E5E5;
+  --button-color: #3D4B60;
+  --text-color: #D5D4D8;
+  --background-color: #1F2937;
+}
+
+.app {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+
+}
+
+form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+form > input[type="color"] {
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  margin-right: 1rem;
+  width: 50px;
+  height: 30px;
+}
+
+form > select {
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  margin-right: 1rem;
+  height: 30px;
+  width: clamp(150px, 35vw, 400px);
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+form > button {
+  background-color: var(--button-color);
+  color: var(--text-color);
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+form > button:hover {
+  background-color: var(--border-color);
+  color: var(--button-color);
+}
+
+form > button:active {
+  background-color: var(--button-color);
+  color: var(--text-color);
+}
+
+form > button:disabled {
+  background-color: var(--border-color);
+  color: var(--text-color);
+  cursor: not-allowed;
+}
+
+.color-swatch {
+  width: clamp(50px, 10vw, 150px);
+  height: clamp(100px, 20vw, 400px);
+  border: 2px solid var(--border-color);
+}
+
+.color-scheme {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.color-cell > .color-swatch {
+  margin-bottom: 10px;
+}
+
+.color-cell > p {
+  font-size: clamp(0.6rem, 1.5vw, 1.5rem);
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+.loading {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text-color);
+}
